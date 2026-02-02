@@ -1,0 +1,312 @@
+{
+    "metadata": {
+        "annee_scolaire": "2025-2026",
+        "niveau": "1ère année IISI",
+        "matiere": "Introduction à l'informatique : bureautique",
+        "enseignant": "Mr. A. EL OUARTI",
+        "mois": "Janvier 2026",
+        "nombre_etudiants": 25
+    },
+    "attendance": [
+        {
+            "id": "1",
+            "Last_name": "EZOUINE",
+            "First_name": "Bilal",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "2",
+            "Last_name": "LAROUSSI",
+            "First_name": "HAFSA",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "3",
+            "Last_name": "BOUTELLAKA",
+            "First_name": "Oussama",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "4",
+            "Last_name": "ZAOUI",
+            "First_name": "AYOUB",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "5",
+            "Last_name": "EBAN NDEMA",
+            "First_name": "JAPHET OSCAR",
+            "status": [
+                "Absent",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "6",
+            "Last_name": "YONGA ROLENGA",
+            "First_name": "KEVINE JEREMY",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "7",
+            "Last_name": "EL GRAINI",
+            "First_name": "Abdelkrim",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "8",
+            "Last_name": "BENTALEB",
+            "First_name": "NOUHAILA",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "9",
+            "Last_name": "BANGUI NDAKALA",
+            "First_name": "SCOTHANIE LUCIANA AMÉLIE",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "10",
+            "Last_name": "CAMARA",
+            "First_name": "MOHAMED SALEMATOU",
+            "status": [
+                "Absent",
+                "Absent",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "11",
+            "Last_name": "SIDIBE",
+            "First_name": "MAMA SAYON",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "12",
+            "Last_name": "BASSIROU HABI",
+            "First_name": "IBRAHIM",
+            "status": [
+                "Absent",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "13",
+            "Last_name": "ADAMOU KARIMOU",
+            "First_name": "ABDOUL BASSIT",
+            "status": [
+                "Absent",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "14",
+            "Last_name": "YAHYIAOUI IDRISSI",
+            "First_name": "WIJDANE",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "15",
+            "Last_name": "TSIMIKODY",
+            "First_name": "KALED",
+            "status": [
+                "Absent",
+                "Absent",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "16",
+            "Last_name": "ANSAR",
+            "First_name": "MAISSAE",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "17",
+            "Last_name": "EZ-ZAIM",
+            "First_name": "ZAKARIAE",
+            "status": [
+                "Absent",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "18",
+            "Last_name": "KARIMOU LAMBONI",
+            "First_name": "SALIME",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "19",
+            "Last_name": "HAROUNA ABDOU",
+            "First_name": "NANA AMINATOU",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "20",
+            "Last_name": "SBAI",
+            "First_name": "ABDELILAH",
+            "status": [
+                "Present",
+                "Present",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "21",
+            "Last_name": "GOUMOU",
+            "First_name": "FRANCOIS",
+            "status": [
+                "Absent",
+                "Absent",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "22",
+            "Last_name": "MBA RIOPO",
+            "First_name": "DANIEL",
+            "status": [
+                "Absent",
+                "Absent",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "23",
+            "Last_name": "AZRIMAK",
+            "First_name": "MAROUANE",
+            "status": [
+                "Absent",
+                "Absent",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "24",
+            "Last_name": "MEBALE M'ONA",
+            "First_name": "EMMA RICHARD TRÉSOR",
+            "status": [
+                "Absent",
+                "Absent",
+                null,
+                null,
+                null
+            ]
+        },
+        {
+            "id": "25",
+            "Last_name": "OSSIMA MOTO",
+            "First_name": "ABEL JEREMIE",
+            "status": [
+                "Absent",
+                "Absent",
+                null,
+                null,
+                null
+            ]
+        }
+    ]
+}
