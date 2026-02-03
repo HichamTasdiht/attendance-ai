@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Attendance AI - Gestion des Présences</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">📋</span>
+                <h1>Attendance<span class="highlight">AI</span></h1>
+            </div>
+            <p class="tagline">Système Intelligent de Gestion des Présences</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section id="upload-section" class="card upload-card">
+                <div class="card-header">
+                    <h2>📤 Importer une Feuille de Présence</h2>
+                    <p>Glissez-déposez un fichier PDF ou cliquez pour sélectionner</p>
+                </div>
+                
+                <div class="upload-zone" id="upload-zone">
+                    <div class="upload-content">
+                        <div class="upload-icon">📄</div>
+                        <p class="upload-text">Déposez votre fichier PDF ici</p>
+                        <p class="upload-subtext">ou cliquez pour parcourir</p>
+                        <input type="file" id="file-input" accept=".pdf" hidden>
+                    </div>
+                </div>
+                
+                <div class="file-info" id="file-info" style="display: none;">
+                    <span class="file-icon">📎</span>
+                    <span class="file-name" id="file-name"></span>
+                    <button class="btn-remove" id="btn-remove">✕</button>
+                </div>
+                
+                <button class="btn-primary" id="btn-process" disabled>
+                    <span class="btn-text">Analyser le Document</span>
+                    <span class="btn-icon">🔍</span>
+                </button>
+            </section>
+
+            <!-- Processing Indicator -->
+            <section id="processing-section" class="card processing-card" style="display: none;">
+                <div class="spinner"></div>
+                <h3>Analyse en cours...</h3>
+                <p class="processing-text">L'IA examine votre document</p>
+                <div class="progress-bar">
+                    <div class="progress-fill"></div>
+                </div>
+            </section>
+
+            <!-- Results Section -->
+            <section id="results-section" class="card results-card" style="display: none;">
+                <div class="card-header">
+                    <h2>📊 Résultats de l'Analyse</h2>
+                </div>
+
+                <!-- Metadata -->
+                <div class="metadata-grid" id="metadata-grid">
+                    <!-- Populated by JS -->
+                </div>
+
+                <!-- Excel Detection -->
+                <div class="excel-detection" id="excel-detection">
+                    <!-- Populated by JS -->
+                </div>
+
+                <!-- Attendance Table -->
+                <div class="table-container">
+                    <table class="attendance-table" id="attendance-table">
+                        <thead>
+                            <tr>
+                                <th>#</th>
+                                <th>Nom</th>
+                                <th>Prénom</th>
+                                <th>S1</th>
+                                <th>S2</th>
+                                <th>S3</th>
+                                <th>S4</th>
+                                <th>S5</th>
+                            </tr>
+                        </thead>
+                        <tbody id="attendance-body">
+                            <!-- Populated by JS -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Actions -->
+                <div class="actions">
+                    <button class="btn-secondary" id="btn-new">
+                        <span>🔄</span> Nouvelle Analyse
+                    </button>
+                    <button class="btn-primary" id="btn-update-excel">
+                        <span>💾</span> Mettre à jour Excel
+                    </button>
+                </div>
+            </section>
+
+            <!-- Error Section -->
+            <section id="error-section" class="card error-card" style="display: none;">
+                <div class="error-icon">⚠️</div>
+                <h3>Erreur</h3>
+                <p id="error-message"></p>
+                <button class="btn-secondary" id="btn-retry">Réessayer</button>
+            </section>
+
+            <!-- Success Section -->
+            <section id="success-section" class="card success-card" style="display: none;">
+                <div class="success-icon">✅</div>
+                <h3>Mise à jour réussie!</h3>
+                <p id="success-message"></p>
+                <div class="success-details" id="success-details"></div>
+                <button class="btn-primary" id="btn-done">Nouvelle Analyse</button>
+            </section>
+
+            <!-- Manual Intervention Section -->
+            <section id="intervention-section" class="card intervention-card" style="display: none;">
+                <div class="intervention-icon">⚠️</div>
+                <h3>Intervention Manuelle Requise</h3>
+                <p>Certains éléments n'ont pas pu être traités automatiquement:</p>
+                <ul id="intervention-list"></ul>
+                <div class="actions">
+                    <button class="btn-secondary" id="btn-ignore">Ignorer et Continuer</button>
+                    <button class="btn-primary" id="btn-close-intervention">Fermer</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2026 AttendanceAI - SupMTI Meknès</p>
+        </footer>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
