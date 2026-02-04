@@ -1,9 +1,17 @@
 import os
 import json
+from dotenv import load_dotenv
 from brain.processor import process_attendance_dynamic
 
+# Load environment variables from .env file
+load_dotenv()
+
 def main():
-    API_KEY = "AIzaSyASHU7SFC_XgCECbF__NX8B_h0caoV2Z_0"
+    API_KEY = os.getenv("GEMINI_API_KEY")
+    if not API_KEY:
+        print("--- ERROR: GEMINI_API_KEY not found in .env file! ---")
+        return
+        
     INPUT_FILE = "attendance_scan.pdf"
     OUTPUT_FILE = "results.json"
 

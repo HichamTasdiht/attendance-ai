@@ -1,7 +1,7 @@
 {
     "metadata": {
         "annee_scolaire": "2025-2026",
-        "niveau": "1ère année IISI",
+        "niveau": "1ere annee IISI",
         "matiere": "Introduction à l'informatique : bureautique",
         "enseignant": "Mr. A. EL OUARTI",
         "mois": "Janvier 2026",
@@ -166,7 +166,7 @@
         },
         {
             "id": "14",
-            "Last_name": "YAHYIAOUI IDRISSI",
+            "Last_name": "YAHYAOUI IDRISSI",
             "First_name": "WIJDANE",
             "status": [
                 "Present",
@@ -287,7 +287,7 @@
         {
             "id": "24",
             "Last_name": "MEBALE M'ONA",
-            "First_name": "EMMA RICHARD TRÉSOR",
+            "First_name": "EMMA RICHARD TRESOR",
             "status": [
                 "Absent",
                 "Absent",

@@ -7,3 +7,15 @@ pymupdf>=1.24.0
 # The replacement for pdf2image, includes the 'fitz' engine
 pillow>=10.0.0
 # Used for image byte handling and quality optimization
+
+# --- Web Framework ---
+flask>=3.0.0
+# Web server for the UI
+
+# --- Excel Processing ---
+openpyxl>=3.1.0
+# For reading and writing Excel files
+
+# --- Environment Variables ---
+python-dotenv>=1.0.0
+# For loading .env files
